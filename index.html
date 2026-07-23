@@ -153,6 +153,7 @@
         <a href="/services/">Services</a>
         <a href="/portfolio.html">Portfolio</a>
         <a href="/service-areas/">Service Areas</a>
+        <a href="/blog/">Blog</a>
         <a href="/about.html">About</a>
         <a href="/contact.html">Contact</a>
       </nav>
@@ -171,83 +172,166 @@
 
   <main>
     <section class="hero" aria-label="Hero">
-      <div class="hero-bg" style="background-image: url('/images/hero-epoxy.jpg');" role="img" aria-label="Professional epoxy flooring installation in Tampa"></div>
+      <div class="hero-slideshow" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('/images/hero-epoxy.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('/images/gallery-marble-epoxy.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('/images/gallery-hardwood.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('/images/gallery-lvp.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('/images/service-tile.jpg')"></div>
+      </div>
       <div class="hero-overlay"></div>
+      <div class="hero-particles"></div>
       <div class="container hero-content">
-        <div class="hero-badge">Tampa Bay's Trusted Flooring Contractor</div>
-        <h1>Elevate Your Space with Premium Flooring &amp; Epoxy</h1>
-        <p>From indestructible garage epoxies to breathtaking luxury vinyl, hardwood, tile, and carpet — we deliver flawless installations backed by a 100% satisfaction guarantee across Tampa and surrounding areas.</p>
+        <div class="hero-badge"><span class="pulse-dot"></span> Tampa Bay's #1 Flooring Contractor</div>
+        <h1>Elevate Your Space with <em>Premium Flooring</em> &amp; Epoxy</h1>
+        <p>Epoxy, tile, hardwood, vinyl &amp; carpet — installed by certified pros from one trusted Tampa team. 100% satisfaction guaranteed across Hillsborough, Pinellas &amp; Pasco counties.</p>
         <div class="hero-buttons">
           <a href="/contact.html" class="btn btn-primary">Get Free Estimate</a>
           <a href="tel:+18136660115" class="btn btn-secondary">Call 813-666-0115</a>
         </div>
         <div class="hero-stats">
-          <div class="stat-item"><strong>15+</strong><span>Years Experience</span></div>
-          <div class="stat-item"><strong>2,500+</strong><span>Projects Completed</span></div>
-          <div class="stat-item"><strong>Tampa Bay</strong><span>Local &amp; Trusted</span></div>
+          <div class="stat-item"><strong data-count="15" data-suffix="+">15+</strong><span>Years Experience</span></div>
+          <div class="stat-item"><strong data-count="2500" data-suffix="+">2,500+</strong><span>Projects Completed</span></div>
+          <div class="stat-item"><strong>28</strong><span>Flooring Services</span></div>
         </div>
       </div>
+      <div class="hero-slide-indicators" aria-label="Hero slideshow">
+        <button type="button" class="active" aria-label="Slide 1"></button>
+        <button type="button" aria-label="Slide 2"></button>
+        <button type="button" aria-label="Slide 3"></button>
+        <button type="button" aria-label="Slide 4"></button>
+        <button type="button" aria-label="Slide 5"></button>
+      </div>
     </section>
+
+    <div class="showcase-strip" aria-hidden="true">
+      <div class="showcase-track">
+        <img src="/images/hero-epoxy.jpg" alt="" loading="lazy"><img src="/images/gallery-marble-epoxy.jpg" alt="" loading="lazy"><img src="/images/gallery-hardwood.jpg" alt="" loading="lazy"><img src="/images/gallery-lvp.jpg" alt="" loading="lazy"><img src="/images/gallery-herringbone.jpg" alt="" loading="lazy"><img src="/images/service-tile.jpg" alt="" loading="lazy"><img src="/images/service-epoxy.jpg" alt="" loading="lazy"><img src="/images/about-team.jpg" alt="" loading="lazy">
+        <img src="/images/hero-epoxy.jpg" alt="" loading="lazy"><img src="/images/gallery-marble-epoxy.jpg" alt="" loading="lazy"><img src="/images/gallery-hardwood.jpg" alt="" loading="lazy"><img src="/images/gallery-lvp.jpg" alt="" loading="lazy"><img src="/images/gallery-herringbone.jpg" alt="" loading="lazy"><img src="/images/service-tile.jpg" alt="" loading="lazy"><img src="/images/service-epoxy.jpg" alt="" loading="lazy"><img src="/images/about-team.jpg" alt="" loading="lazy">
+      </div>
+    </div>
 
     <section id="services" aria-labelledby="services-heading">
       <div class="container">
         <div class="section-header reveal">
           <span class="section-label">Our Services</span>
-          <h2 id="services-heading">Flooring Services in Tampa &amp; Surrounding Areas</h2>
-          <p>Licensed flooring contractor specializing in epoxy, tile, hardwood, vinyl, and carpet installation for residential and commercial properties.</p>
+          <h2 id="services-heading">28 Flooring Services Across Tampa Bay</h2>
+          <p>Google-verified categories: Flooring Contractor, Tile Contractor, Wood Flooring Contractor &amp; Carpet Installer — all from one Tampa location.</p>
+        </div>
+        <div class="category-tabs reveal">
+          <button class="category-tab active" data-category="all" type="button">All Services</button>
+          <button class="category-tab" data-category="flooring" type="button">Flooring Contractor</button>
+          <button class="category-tab" data-category="tile" type="button">Tile Contractor</button>
+          <button class="category-tab" data-category="wood" type="button">Wood Flooring</button>
+          <button class="category-tab" data-category="carpet" type="button">Carpet Installer</button>
         </div>
         <div class="services-grid">
-          <article class="service-card reveal">
-            <img src="/images/service-epoxy.jpg" alt="Epoxy flooring installation Tampa FL" width="400" height="200" loading="lazy">
-            <div class="service-card-body">
-              <h3>Epoxy Flooring</h3>
-              <p>Durable, high-gloss epoxy coatings for garages, commercial spaces, and residential floors.</p>
-              <a href="/services/epoxy-flooring.html" class="service-link">View Details &rarr;</a>
-            </div>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/service-epoxy.jpg" alt="Epoxy flooring Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Epoxy Flooring</h3><p>Industrial-grade epoxy for commercial and residential spaces.</p><a href="/services/epoxy-flooring.html" class="service-link">View Details &rarr;</a></div>
           </article>
-          <article class="service-card reveal">
-            <img src="/images/service-tile.jpg" alt="Tile installation contractor Tampa Bay" width="400" height="200" loading="lazy">
-            <div class="service-card-body">
-              <h3>Tile Installation</h3>
-              <p>Precision ceramic, porcelain, and natural stone tile installation by certified tile contractors.</p>
-              <a href="/services/tile-installation.html" class="service-link">View Details &rarr;</a>
-            </div>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/gallery-marble-epoxy.jpg" alt="Metallic epoxy Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Metallic Epoxy</h3><p>Stunning marble-like fluid designs for garages and showrooms.</p><a href="/services/metallic-epoxy-flooring.html" class="service-link">View Details &rarr;</a></div>
           </article>
-          <article class="service-card reveal">
-            <img src="/images/service-hardwood.jpg" alt="Hardwood flooring contractor Tampa FL" width="400" height="200" loading="lazy">
-            <div class="service-card-body">
-              <h3>Hardwood Flooring</h3>
-              <p>Timeless wood flooring installation, refinishing, and repair for Tampa Bay homes.</p>
-              <a href="/services/hardwood-flooring.html" class="service-link">View Details &rarr;</a>
-            </div>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/hero-epoxy.jpg" alt="Garage epoxy Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Garage Floor Epoxy</h3><p>Oil, chemical &amp; hot tire resistant garage coatings.</p><a href="/services/garage-epoxy.html" class="service-link">View Details &rarr;</a></div>
           </article>
-          <article class="service-card reveal">
-            <img src="/images/gallery-lvp.jpg" alt="Luxury vinyl plank flooring Tampa" width="400" height="200" loading="lazy">
-            <div class="service-card-body">
-              <h3>Luxury Vinyl Plank</h3>
-              <p>Waterproof, durable LVP that replicates natural wood — perfect for Florida humidity.</p>
-              <a href="/services/vinyl-flooring.html" class="service-link">View Details &rarr;</a>
-            </div>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/service-epoxy.jpg" alt="Flake epoxy Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Flake Epoxy Systems</h3><p>Slip-resistant multi-color flake for garages and warehouses.</p><a href="/services/flake-epoxy-flooring.html" class="service-link">View Details &rarr;</a></div>
           </article>
-          <article class="service-card reveal">
-            <img src="/images/gallery-herringbone.jpg" alt="Carpet installation Tampa Bay" width="400" height="200" loading="lazy">
-            <div class="service-card-body">
-              <h3>Carpet Installation</h3>
-              <p>Professional carpet installation with expert stretching, seaming, and padding selection.</p>
-              <a href="/services/carpet-installation.html" class="service-link">View Details &rarr;</a>
-            </div>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/gallery-lvp.jpg" alt="Luxury vinyl plank Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Luxury Vinyl Plank</h3><p>100% waterproof LVP perfect for Florida humidity.</p><a href="/services/luxury-vinyl-plank.html" class="service-link">View Details &rarr;</a></div>
           </article>
-          <article class="service-card reveal">
-            <img src="/images/gallery-marble-epoxy.jpg" alt="Garage floor epoxy Tampa" width="400" height="200" loading="lazy">
-            <div class="service-card-body">
-              <h3>Garage Floor Epoxy</h3>
-              <p>Transform your garage with flake and metallic epoxy resistant to oil, chemicals, and hot tires.</p>
-              <a href="/services/garage-epoxy.html" class="service-link">View Details &rarr;</a>
-            </div>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/gallery-hardwood.jpg" alt="Laminate flooring Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Laminate Flooring</h3><p>Scratch-resistant, budget-friendly for any room.</p><a href="/services/laminate-flooring.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/about-team.jpg" alt="Commercial flooring Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Commercial Flooring</h3><p>Warehouses, retail, restaurants — heavy-duty solutions.</p><a href="/services/commercial-flooring.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="flooring">
+            <img src="/images/gallery-herringbone.jpg" alt="Flooring replacement Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Flooring Contractor</span><h3>Flooring Replacement</h3><p>Complete tear-out and new surface installation.</p><a href="/services/flooring-replacement.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="tile">
+            <img src="/images/service-tile.jpg" alt="Tile installation Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Tile Contractor</span><h3>Tile Installation</h3><p>Ceramic, porcelain &amp; natural stone by certified pros.</p><a href="/services/tile-installation.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="tile">
+            <img src="/images/gallery-marble-epoxy.jpg" alt="Porcelain tile Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Tile Contractor</span><h3>Porcelain Tile</h3><p>Durable large-format tile for high-traffic areas.</p><a href="/services/porcelain-tile.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="tile">
+            <img src="/images/service-tile.jpg" alt="Backsplash Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Tile Contractor</span><h3>Backsplash Installation</h3><p>Custom kitchen and bathroom backsplash tile.</p><a href="/services/backsplash-installation.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="tile">
+            <img src="/images/service-tile.jpg" alt="Shower tile Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Tile Contractor</span><h3>Shower Tile</h3><p>Waterproof shower and tub surround installation.</p><a href="/services/shower-tile.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="wood">
+            <img src="/images/service-hardwood.jpg" alt="Hardwood flooring Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Wood Flooring</span><h3>Hardwood Flooring</h3><p>Timeless wood install, refinish &amp; repair.</p><a href="/services/hardwood-flooring.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="wood">
+            <img src="/images/gallery-hardwood.jpg" alt="Engineered hardwood Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Wood Flooring</span><h3>Engineered Hardwood</h3><p>Humidity-stable wood for Florida homes.</p><a href="/services/engineered-hardwood.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="wood">
+            <img src="/images/gallery-herringbone.jpg" alt="Wood floor refinishing Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Wood Flooring</span><h3>Wood Floor Refinishing</h3><p>Restore worn hardwood to like-new condition.</p><a href="/services/wood-floor-refinishing.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="carpet">
+            <img src="/images/gallery-herringbone.jpg" alt="Carpet installation Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Carpet Installer</span><h3>Carpet Installation</h3><p>Expert stretching, seaming &amp; padding.</p><a href="/services/carpet-installation.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="carpet">
+            <img src="/images/about-team.jpg" alt="Carpet replacement Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Carpet Installer</span><h3>Carpet Replacement</h3><p>Full removal and new carpet installation.</p><a href="/services/carpet-replacement.html" class="service-link">View Details &rarr;</a></div>
+          </article>
+          <article class="service-card reveal" data-category="carpet">
+            <img src="/images/gallery-lvp.jpg" alt="Stair carpet Tampa" loading="lazy">
+            <div class="service-card-body"><span class="service-category-tag">Carpet Installer</span><h3>Stair Carpet</h3><p>Waterfall &amp; Hollywood style stair installation.</p><a href="/services/stair-carpet.html" class="service-link">View Details &rarr;</a></div>
           </article>
         </div>
         <div style="text-align:center; margin-top:2.5rem;" class="reveal">
-          <a href="/services/" class="btn btn-outline">View All Services</a>
+          <a href="/services/" class="btn btn-outline">View All 28 Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section-bg-image" style="background-image:url('/images/gallery-marble-epoxy.jpg')" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Why Suncoast</span>
+          <h2 id="why-heading">Tampa Bay's Most Trusted Flooring Team</h2>
+          <p>One location. One team. Every floor covering. No outsourcing — ever.</p>
+        </div>
+        <div class="why-grid reveal">
+          <div class="why-card"><div class="why-icon">&#127942;</div><h3>15+ Years</h3><p>Over a decade and a half transforming Tampa Bay homes and businesses.</p></div>
+          <div class="why-card"><div class="why-icon">&#128737;</div><h3>Licensed &amp; Insured</h3><p>Fully licensed for all floor coverings with complete liability coverage.</p></div>
+          <div class="why-card"><div class="why-icon">&#128170;</div><h3>Never Outsourced</h3><p>Our own certified installers on every job — no random subcontractors.</p></div>
+          <div class="why-card"><div class="why-icon">&#11088;</div><h3>5-Star Rated</h3><p>Hundreds of 5-star reviews across Google, Yelp, and Facebook.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our Process</span>
+          <h2 id="process-heading">From Estimate to Flawless Finish</h2>
+        </div>
+        <div class="process-grid reveal">
+          <div class="process-step"><h3>Free Estimate</h3><p>On-site consultation with material recommendations tailored to your space and budget.</p></div>
+          <div class="process-step"><h3>Subfloor Prep</h3><p>Grinding, leveling, moisture testing — the foundation every great floor needs.</p></div>
+          <div class="process-step"><h3>Expert Install</h3><p>Certified installers using industrial-grade materials and precision techniques.</p></div>
+          <div class="process-step"><h3>Final Walkthrough</h3><p>100% satisfaction guarantee — we don't leave until you're thrilled.</p></div>
         </div>
       </div>
     </section>
@@ -273,13 +357,50 @@
             <div class="gallery-overlay"><h4>Luxury Vinyl Plank</h4><span>St. Petersburg, FL</span></div>
           </div>
           <div class="gallery-item reveal">
-            <img src="/images/gallery-herringbone.jpg" alt="Herringbone wood floor Brandon" width="400" height="300" loading="lazy">
+            <img src="/images/gallery-herringbone.jpg" alt="Herringbone wood floor Brandon" loading="lazy">
             <div class="gallery-overlay"><h4>Herringbone Pattern</h4><span>Brandon, FL</span></div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="/images/service-epoxy.jpg" alt="Commercial epoxy Tampa" loading="lazy">
+            <div class="gallery-overlay"><h4>Commercial Epoxy</h4><span>Tampa, FL</span></div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="/images/service-tile.jpg" alt="Tile bathroom Tampa" loading="lazy">
+            <div class="gallery-overlay"><h4>Tile Bathroom</h4><span>Wesley Chapel, FL</span></div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="/images/about-team.jpg" alt="Flooring team Tampa" loading="lazy">
+            <div class="gallery-overlay"><h4>Whole-Home LVP</h4><span>Riverview, FL</span></div>
           </div>
         </div>
         <div style="text-align:center; margin-top:2rem;" class="reveal">
           <a href="/portfolio.html" class="btn btn-primary">View Full Portfolio</a>
         </div>
+      </div>
+    </section>
+
+    <section id="blog" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Expert Advice</span>
+          <h2 id="blog-heading">Flooring Tips from Tampa's Best</h2>
+          <p>Guides, comparisons, and insider knowledge from 15+ years of Tampa Bay installations.</p>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card reveal">
+            <a href="/blog/why-choose-suncoast-flooring-tampa.html"><img src="/images/about-team.jpg" alt="Why choose Suncoast Flooring" loading="lazy"></a>
+            <div class="blog-card-body"><div class="blog-meta"><span>July 23, 2026</span></div><h3><a href="/blog/why-choose-suncoast-flooring-tampa.html">Why Tampa Homeowners Choose Suncoast</a></h3><p>15+ years, 2,500+ projects, and a 100% satisfaction guarantee — here's what sets us apart.</p><a href="/blog/why-choose-suncoast-flooring-tampa.html" class="service-link">Read More &rarr;</a></div>
+          </article>
+          <article class="blog-card reveal">
+            <a href="/blog/best-flooring-tampa-humidity.html"><img src="/images/gallery-lvp.jpg" alt="Best flooring Tampa humidity" loading="lazy"></a>
+            <div class="blog-card-body"><div class="blog-meta"><span>July 22, 2026</span></div><h3><a href="/blog/best-flooring-tampa-humidity.html">Best Flooring for Tampa Humidity</a></h3><p>Which floors survive Florida heat and humidity? Our experts break it down.</p><a href="/blog/best-flooring-tampa-humidity.html" class="service-link">Read More &rarr;</a></div>
+          </article>
+          <article class="blog-card reveal">
+            <a href="/blog/why-suncoast-is-best-flooring-company.html"><img src="/images/gallery-marble-epoxy.jpg" alt="Best flooring company Tampa" loading="lazy"></a>
+            <div class="blog-card-body"><div class="blog-meta"><span>July 18, 2026</span></div><h3><a href="/blog/why-suncoast-is-best-flooring-company.html">10 Reasons We're Tampa's Best</a></h3><p>Licensed, never outsourced, obsessed with quality — the Suncoast difference.</p><a href="/blog/why-suncoast-is-best-flooring-company.html" class="service-link">Read More &rarr;</a></div>
+          </article>
+        </div>
+        <div style="text-align:center;margin-top:2.5rem;" class="reveal"><a href="/blog/" class="btn btn-primary">View All Articles</a></div>
       </div>
     </section>
 
@@ -396,7 +517,8 @@
             <li><a href="/services/tile-installation.html">Tile Installation</a></li>
             <li><a href="/services/hardwood-flooring.html">Hardwood Flooring</a></li>
             <li><a href="/services/carpet-installation.html">Carpet Installation</a></li>
-            <li><a href="/services/vinyl-flooring.html">Luxury Vinyl Plank</a></li>
+            <li><a href="/services/luxury-vinyl-plank.html">Luxury Vinyl Plank</a></li>
+            <li><a href="/blog/">Blog</a></li>
           </ul>
         </div>
         <div class="footer-col">
