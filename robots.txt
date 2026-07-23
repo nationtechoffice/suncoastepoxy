@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://suncoastflooringepoxy.com/sitemap.xml
+
+# IndexNow key file
+# https://suncoastflooringepoxy.com/a7f3c9e2b8d14f6a9c2e5b7d4f8a1c3e.txt
